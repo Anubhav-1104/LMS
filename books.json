@@ -1,0 +1,3486 @@
+{
+"page": 1,
+"numFound": 373,
+"reading_log_entries": [
+{
+"work": {
+"title": "The past and future city",
+"key": "/works/OL20042983W",
+"author_keys": [
+"/authors/OL7611649A"
+],
+"author_names": [
+"Stephanie Meeks"
+],
+"first_publish_year": 2016,
+"lending_edition_s": "OL27223015M",
+"edition_key": [
+"OL50694013M",
+"OL28608418M",
+"OL27223015M"
+],
+"cover_id": 12586773,
+"cover_edition_key": "OL27223015M"
+},
+"logged_edition": "/books/OL27223015M",
+"logged_date": "2025/12/03, 04:32:13"
+},
+{
+"work": {
+"title": "Genome editing with the CRISPR Cas9 system",
+"key": "/works/OL35290898W",
+"author_keys": [
+"/authors/OL12769790A"
+],
+"author_names": [
+"Paris Roidos"
+],
+"first_publish_year": 2016,
+"lending_edition_s": "OL47702827M",
+"edition_key": [
+"OL47702827M"
+],
+"cover_id": null,
+"cover_edition_key": null
+},
+"logged_edition": null,
+"logged_date": "2025/12/01, 21:40:52"
+},
+{
+"work": {
+"title": "Le petit prince",
+"key": "/works/OL10263W",
+"author_keys": [
+"/authors/OL31901A"
+],
+"author_names": [
+"Antoine de Saint-Exupéry"
+],
+"first_publish_year": 1943,
+"lending_edition_s": "OL22007893M",
+"edition_key": [
+"OL31987530M",
+"OL32162518M",
+"OL32190433M",
+"OL35664014M",
+"OL35669163M",
+"OL32684910M",
+"OL46374094M",
+"OL10451344M",
+"OL44983527M",
+"OL52005637M",
+"OL47552651M",
+"OL47552657M",
+"OL60669851M",
+"OL13157612M",
+"OL60557146M",
+"OL60495966M",
+"OL53420478M",
+"OL42985331M",
+"OL41249420M",
+"OL41555524M",
+"OL42059000M",
+"OL38618653M",
+"OL36659328M",
+"OL43362753M",
+"OL35376952M",
+"OL32590221M",
+"OL32381422M",
+"OL53198308M",
+"OL52098313M",
+"OL49205424M",
+"OL43090366M",
+"OL40225490M",
+"OL33939102M",
+"OL42990893M",
+"OL36835046M",
+"OL36819350M",
+"OL33009514M",
+"OL13153978M",
+"OL42956805M",
+"OL40265857M",
+"OL33970307M",
+"OL40318530M",
+"OL40305343M",
+"OL36633904M",
+"OL40260637M",
+"OL22007893M",
+"OL9612594M",
+"OL38790050M",
+"OL38796687M",
+"OL38799852M",
+"OL39274542M",
+"OL38019581M",
+"OL39499934M",
+"OL40459388M",
+"OL40464177M",
+"OL40596988M",
+"OL9149317M",
+"OL9686244M",
+"OL11140148M",
+"OL8839936M",
+"OL9204685M",
+"OL7723565M",
+"OL8104034M",
+"OL9894394M",
+"OL13156419M",
+"OL8840294M",
+"OL13257310M",
+"OL12020728M",
+"OL12790355M",
+"OL12096764M",
+"OL12648617M",
+"OL9606885M",
+"OL9842223M",
+"OL12346555M",
+"OL9028259M",
+"OL9107835M",
+"OL12984021M",
+"OL9109311M",
+"OL13425982M",
+"OL12346556M",
+"OL9829529M",
+"OL8935860M",
+"OL12346557M",
+"OL12634507M",
+"OL27935309M",
+"OL13312202M",
+"OL9116873M",
+"OL9199165M",
+"OL12348817M",
+"OL11140147M",
+"OL9188373M",
+"OL9162316M",
+"OL13159808M",
+"OL8839231M",
+"OL8840159M",
+"OL8840187M",
+"OL12398194M",
+"OL9366685M",
+"OL8840008M",
+"OL12649536M",
+"OL13030884M",
+"OL13425156M",
+"OL13425164M",
+"OL9068586M",
+"OL13078965M",
+"OL9181358M",
+"OL13320387M",
+"OL13003830M",
+"OL7584836M",
+"OL7601445M",
+"OL9049574M",
+"OL9018515M",
+"OL26723534M",
+"OL26877142M",
+"OL26897674M",
+"OL26897675M",
+"OL26962851M",
+"OL27061558M",
+"OL9567312M",
+"OL27265320M",
+"OL28002785M",
+"OL29503884M",
+"OL28902567M",
+"OL29179430M",
+"OL29853672M",
+"OL29420289M",
+"OL29819040M",
+"OL26535135M",
+"OL13183524M",
+"OL9769256M",
+"OL9068278M",
+"OL12797086M",
+"OL11346317M",
+"OL7363262M",
+"OL8137010M",
+"OL23038651M",
+"OL23044907M",
+"OL20667206M",
+"OL5527222M",
+"OL21991651M",
+"OL23040361M",
+"OL22338229M",
+"OL22925025M",
+"OL22936383M",
+"OL18908869M",
+"OL8978524M",
+"OL22116913M",
+"OL9561621M",
+"OL30902653M",
+"OL22250080M",
+"OL22445067M",
+"OL8836943M",
+"OL9018129M",
+"OL18316886M",
+"OL8840305M",
+"OL13057461M",
+"OL15268999M",
+"OL16321738M",
+"OL6777821M",
+"OL8840000M",
+"OL6450693M",
+"OL6516576M",
+"OL8840824M",
+"OL23053656M",
+"OL23030358M",
+"OL22609272M",
+"OL23029894M",
+"OL23081449M",
+"OL22940059M",
+"OL23032605M",
+"OL23036557M",
+"OL22959954M",
+"OL23084757M",
+"OL23055512M",
+"OL23027494M",
+"OL21951333M",
+"OL23097929M",
+"OL23040429M",
+"OL18214816M",
+"OL23033440M",
+"OL11295844M",
+"OL22859051M",
+"OL22967708M",
+"OL5472360M",
+"OL9078456M",
+"OL15289278M",
+"OL28321420M",
+"OL28225049M",
+"OL27489700M",
+"OL9470048M",
+"OL9117140M",
+"OL25441408M",
+"OL22170241M",
+"OL12295641M",
+"OL26914634M",
+"OL26875596M",
+"OL12953069M",
+"OL22154097M",
+"OL12952802M",
+"OL26357785M",
+"OL22051593M",
+"OL26872495M",
+"OL26232496M",
+"OL25889064M",
+"OL24325802M",
+"OL13203862M",
+"OL35263669M",
+"OL35382802M",
+"OL35719505M",
+"OL36000847M",
+"OL38586934M",
+"OL36813498M",
+"OL36802991M",
+"OL36321571M",
+"OL35757558M",
+"OL35748131M",
+"OL35746536M",
+"OL35472945M",
+"OL35137804M",
+"OL34534932M",
+"OL33968471M",
+"OL33374152M",
+"OL33348956M",
+"OL33346448M",
+"OL33319412M",
+"OL33318525M",
+"OL33317672M",
+"OL33314995M",
+"OL33314317M",
+"OL33310482M",
+"OL33310481M",
+"OL33308924M",
+"OL38474478M",
+"OL35746108M",
+"OL34732508M",
+"OL33867375M",
+"OL33492300M",
+"OL35142152M",
+"OL34367028M",
+"OL33953195M",
+"OL33938648M",
+"OL40969190M",
+"OL34108706M",
+"OL42311720M",
+"OL36283341M",
+"OL35601719M",
+"OL35956942M",
+"OL35866591M",
+"OL40845434M",
+"OL40712781M",
+"OL40631778M",
+"OL40936135M",
+"OL43347071M",
+"OL44163764M",
+"OL44789559M",
+"OL7884844M",
+"OL25621382M",
+"OL33995936M",
+"OL24886645M",
+"OL34010396M",
+"OL27105956M",
+"OL3391645M",
+"OL36823027M",
+"OL36815896M",
+"OL22640041M",
+"OL18192587M",
+"OL7465755M",
+"OL7465618M",
+"OL34096609M",
+"OL10488492M",
+"OL22202673M",
+"OL22486014M",
+"OL10487617M",
+"OL10457210M",
+"OL10457209M",
+"OL9614487M",
+"OL38016296M",
+"OL34706509M",
+"OL33782188M",
+"OL2313732M",
+"OL7366037M",
+"OL22931889M",
+"OL3492122M",
+"OL5414002M",
+"OL7365510M",
+"OL23113545M",
+"OL6777822M",
+"OL23113543M",
+"OL21149605M",
+"OL26897664M",
+"OL1733185M",
+"OL7363755M",
+"OL33249360M",
+"OL7359262M",
+"OL38243781M",
+"OL14949454M",
+"OL46057246M",
+"OL46067349M",
+"OL16166483M",
+"OL15613493M",
+"OL19374492M",
+"OL18353093M",
+"OL16690339M",
+"OL16413694M",
+"OL23796257M",
+"OL6462595M",
+"OL23248210M",
+"OL17764184M",
+"OL17703476M",
+"OL16776423M",
+"OL13721341M",
+"OL20797289M",
+"OL27266419M",
+"OL19597692M",
+"OL18192584M",
+"OL17542754M",
+"OL16393754M",
+"OL22561156M",
+"OL22306145M",
+"OL13933375M",
+"OL20747433M",
+"OL26466203M",
+"OL17775740M",
+"OL19426500M",
+"OL22912265M",
+"OL13798151M",
+"OL23264111M",
+"OL19301522M",
+"OL16545445M",
+"OL20651481M",
+"OL14829337M",
+"OL19645067M",
+"OL17730443M",
+"OL3643529M",
+"OL32036675M",
+"OL22196357M",
+"OL22560283M",
+"OL911549M",
+"OL13984276M",
+"OL23026938M",
+"OL30525320M",
+"OL19436487M",
+"OL640698M",
+"OL20961324M",
+"OL24325798M",
+"OL27264626M",
+"OL23082308M",
+"OL22250074M",
+"OL32897247M",
+"OL25763420M",
+"OL32361155M",
+"OL25763429M",
+"OL27264625M",
+"OL16168440M",
+"OL25556821M",
+"OL8935861M",
+"OL18324498M",
+"OL22577310M",
+"OL26377674M",
+"OL39468190M",
+"OL32117993M",
+"OL38571493M",
+"OL13430352M",
+"OL24375637M",
+"OL22966640M",
+"OL804137M",
+"OL24373009M",
+"OL24212305M",
+"OL7523005M",
+"OL8137011M",
+"OL10659591M",
+"OL37815959M",
+"OL25435833M",
+"OL39804199M",
+"OL9172277M",
+"OL22016007M",
+"OL20797459M",
+"OL17433617M",
+"OL35514870M",
+"OL22217553M",
+"OL15554601M",
+"OL15358258M",
+"OL23267084M",
+"OL7366018M",
+"OL5413541M",
+"OL24328342M",
+"OL48619M"
+],
+"cover_id": 10708272,
+"cover_edition_key": "OL7366018M"
+},
+"logged_edition": "/books/OL26377674M",
+"logged_date": "2025/11/15, 20:24:50"
+},
+{
+"work": {
+"title": "Analytic geometry and calculus",
+"key": "/works/OL42981041W",
+"author_keys": [
+"/authors/OL10276313A"
+],
+"author_names": [
+"Thurman S. Peterson"
+],
+"first_publish_year": 1955,
+"lending_edition_s": "OL58556693M",
+"edition_key": [
+"OL58556693M"
+],
+"cover_id": 15142127,
+"cover_edition_key": "OL58556693M"
+},
+"logged_edition": "/books/OL58556693M",
+"logged_date": "2025/11/12, 18:04:10"
+},
+{
+"work": {
+"title": "No contest",
+"key": "/works/OL1908440W",
+"author_keys": [
+"/authors/OL228538A"
+],
+"author_names": [
+"Alfie Kohn"
+],
+"first_publish_year": 1986,
+"lending_edition_s": "OL21365864M",
+"edition_key": [
+"OL29685917M",
+"OL37180313M",
+"OL37403933M",
+"OL21100607M",
+"OL7466430M",
+"OL21365864M",
+"OL2717294M",
+"OL1722648M"
+],
+"cover_id": 256200,
+"cover_edition_key": "OL1722648M"
+},
+"logged_edition": "/books/OL21365864M",
+"logged_date": "2025/10/20, 05:26:59"
+},
+{
+"work": {
+"title": "Pedagogia do oprimido",
+"key": "/works/OL1870556W",
+"author_keys": [
+"/authors/OL223954A"
+],
+"author_names": [
+"Paulo Freire"
+],
+"first_publish_year": 1967,
+"lending_edition_s": null,
+"edition_key": [
+"OL50971502M",
+"OL17932398M",
+"OL18607409M",
+"OL5368046M",
+"OL1734248M",
+"OL2288114M",
+"OL5698795M",
+"OL21328353M",
+"OL18693147M",
+"OL18642758M",
+"OL22588627M",
+"OL6781966M",
+"OL18089901M",
+"OL8069131M",
+"OL20819128M",
+"OL22629375M",
+"OL22341588M",
+"OL21520073M",
+"OL18455472M"
+],
+"cover_id": 630082,
+"cover_edition_key": "OL6781966M"
+},
+"logged_edition": null,
+"logged_date": "2025/10/20, 05:25:42"
+},
+{
+"work": {
+"title": "Genomics in a Nutshell",
+"key": "/works/OL43921517W",
+"author_keys": [
+"/authors/OL15509317A"
+],
+"author_names": [
+"Michael E. Karpeles (Mek)"
+],
+"first_publish_year": 2025,
+"lending_edition_s": null,
+"edition_key": [
+"OL59885068M"
+],
+"cover_id": 15115400,
+"cover_edition_key": "OL59885068M"
+},
+"logged_edition": "/books/OL59885068M",
+"logged_date": "2025/10/14, 20:22:17"
+},
+{
+"work": {
+"title": "The mind illuminated",
+"key": "/works/OL19719691W",
+"author_keys": [
+"/authors/OL7525492A",
+"/authors/OL7989358A",
+"/authors/OL7832981A",
+"/authors/OL7989359A"
+],
+"author_names": [
+"Culadasa John Yates",
+"Matthew Immergut PhD",
+"Sean Runnette",
+"Jeremy Graves"
+],
+"first_publish_year": 2015,
+"lending_edition_s": null,
+"edition_key": [
+"OL34895195M",
+"OL27189869M",
+"OL26932820M",
+"OL29324991M",
+"OL32251591M",
+"OL28291052M",
+"OL35289832M"
+],
+"cover_id": 14496993,
+"cover_edition_key": "OL26932820M"
+},
+"logged_edition": "/books/OL26932820M",
+"logged_date": "2025/06/29, 00:20:36"
+},
+{
+"work": {
+"title": "The Quintet",
+"key": "/works/OL43433058W",
+"author_keys": [
+"/authors/OL15509317A"
+],
+"author_names": [
+"Michael E. Karpeles (Mek)"
+],
+"first_publish_year": 2025,
+"lending_edition_s": "OL59176589M",
+"edition_key": [
+"OL59176589M"
+],
+"cover_id": 15088934,
+"cover_edition_key": "OL59176589M"
+},
+"logged_edition": "/books/OL59176589M",
+"logged_date": "2025/05/23, 21:03:56"
+},
+{
+"work": {
+"title": "On grand strategy",
+"key": "/works/OL19742371W",
+"author_keys": [
+"/authors/OL432543A"
+],
+"author_names": [
+"John Lewis Gaddis"
+],
+"first_publish_year": 2018,
+"lending_edition_s": null,
+"edition_key": [
+"OL26955444M",
+"OL30596255M",
+"OL27333509M",
+"OL30775456M",
+"OL28701202M"
+],
+"cover_id": 8798095,
+"cover_edition_key": "OL27333509M"
+},
+"logged_edition": null,
+"logged_date": "2025/04/24, 15:11:02"
+},
+{
+"work": {
+"title": "The Anxious Generation",
+"key": "/works/OL37575384W",
+"author_keys": [
+"/authors/OL1428806A"
+],
+"author_names": [
+"Jonathan Haidt"
+],
+"first_publish_year": 2024,
+"lending_edition_s": null,
+"edition_key": [
+"OL60578453M",
+"OL59616050M",
+"OL59616051M",
+"OL52184749M",
+"OL56973900M",
+"OL50713593M",
+"OL50635590M"
+],
+"cover_id": 15104803,
+"cover_edition_key": "OL59616050M"
+},
+"logged_edition": "/books/OL50713593M",
+"logged_date": "2025/03/31, 01:11:35"
+},
+{
+"work": {
+"title": "The Food Lab",
+"key": "/works/OL18146664W",
+"author_keys": [
+"/authors/OL7442728A"
+],
+"author_names": [
+"J. Kenji López-Alt"
+],
+"first_publish_year": 2015,
+"lending_edition_s": null,
+"edition_key": [
+"OL46097165M",
+"OL38237993M",
+"OL28269833M",
+"OL28903150M",
+"OL26682267M",
+"OL37754837M",
+"OL26629978M"
+],
+"cover_id": 8314250,
+"cover_edition_key": "OL26629978M"
+},
+"logged_edition": "/books/OL26682267M",
+"logged_date": "2024/12/18, 17:04:46"
+},
+{
+"work": {
+"title": "The complete vegetarian cookbook",
+"key": "/works/OL20000386W",
+"author_keys": [
+"/authors/OL8055932A"
+],
+"author_names": [
+"America's Test Kitchen Staff"
+],
+"first_publish_year": 2015,
+"lending_edition_s": null,
+"edition_key": [
+"OL35963831M",
+"OL27180484M"
+],
+"cover_id": 12508961,
+"cover_edition_key": "OL27180484M"
+},
+"logged_edition": "/books/OL27180484M",
+"logged_date": "2024/09/16, 16:31:08"
+},
+{
+"work": {
+"title": "Not Nice",
+"key": "/works/OL26412853W",
+"author_keys": [
+"/authors/OL8783426A"
+],
+"author_names": [
+"Aziz Gazipura"
+],
+"first_publish_year": 2017,
+"lending_edition_s": null,
+"edition_key": [
+"OL35657423M"
+],
+"cover_id": 12364378,
+"cover_edition_key": "OL35657423M"
+},
+"logged_edition": "/books/OL35657423M",
+"logged_date": "2024/08/12, 22:38:19"
+},
+{
+"work": {
+"title": "How Asia Works: Success and Failure in the World's Most Dynamic Region",
+"key": "/works/OL19358904W",
+"author_keys": [
+"/authors/OL2800341A"
+],
+"author_names": [
+"Joe Studwell"
+],
+"first_publish_year": 2013,
+"lending_edition_s": "OL26815166M",
+"edition_key": [
+"OL26815166M"
+],
+"cover_id": 8474068,
+"cover_edition_key": "OL26815166M"
+},
+"logged_edition": "/books/OL26815166M",
+"logged_date": "2024/08/11, 15:51:13"
+},
+{
+"work": {
+"title": "Strange tools",
+"key": "/works/OL20006331W",
+"author_keys": [
+"/authors/OL4917080A"
+],
+"author_names": [
+"Alva Noë"
+],
+"first_publish_year": 2015,
+"lending_edition_s": null,
+"edition_key": [
+"OL32855581M",
+"OL27452688M",
+"OL27186420M"
+],
+"cover_id": 11687738,
+"cover_edition_key": "OL27186420M"
+},
+"logged_edition": null,
+"logged_date": "2024/04/27, 01:10:20"
+},
+{
+"work": {
+"title": "The Liberation of Sita",
+"key": "/works/OL24321939W",
+"author_keys": [
+"/authors/OL9148104A",
+"/authors/OL9148105A",
+"/authors/OL1469770A"
+],
+"author_names": [
+"Volga",
+"T. Vijay Kumar",
+"C. Vijayasree"
+],
+"first_publish_year": 2016,
+"lending_edition_s": null,
+"edition_key": [
+"OL44178504M",
+"OL32188327M"
+],
+"cover_id": 10841058,
+"cover_edition_key": "OL32188327M"
+},
+"logged_edition": "/books/OL44178504M",
+"logged_date": "2024/04/18, 04:03:14"
+},
+{
+"work": {
+"title": "Making Space",
+"key": "/works/OL8665341W",
+"author_keys": [
+"/authors/OL2924443A"
+],
+"author_names": [
+"Matrix"
+],
+"first_publish_year": 1984,
+"lending_edition_s": null,
+"edition_key": [
+"OL2645717M",
+"OL36015121M",
+"OL8307585M"
+],
+"cover_id": 4781095,
+"cover_edition_key": "OL8307585M"
+},
+"logged_edition": "/books/OL8307585M",
+"logged_date": "2024/04/11, 05:04:26"
+},
+{
+"work": {
+"title": "Discrimination by design",
+"key": "/works/OL4087542W",
+"author_keys": [
+"/authors/OL765626A"
+],
+"author_names": [
+"Leslie Weisman"
+],
+"first_publish_year": 1992,
+"lending_edition_s": "OL1537707M",
+"edition_key": [
+"OL1537707M",
+"OL9765024M"
+],
+"cover_id": 147111,
+"cover_edition_key": "OL9765024M"
+},
+"logged_edition": "/books/OL1537707M",
+"logged_date": "2024/04/10, 20:58:46"
+},
+{
+"work": {
+"title": "Hidden Potential",
+"key": "/works/OL35858291W",
+"author_keys": [
+"/authors/OL3272258A"
+],
+"author_names": [
+"Adam Grant"
+],
+"first_publish_year": 2023,
+"lending_edition_s": null,
+"edition_key": [
+"OL60922198M",
+"OL51809928M",
+"OL50721227M",
+"OL48412410M",
+"OL48399219M"
+],
+"cover_id": 14445208,
+"cover_edition_key": "OL48399219M"
+},
+"logged_edition": "/books/OL48399219M",
+"logged_date": "2024/04/08, 23:15:54"
+},
+{
+"work": {
+"title": "The Ages of Globalization",
+"key": "/works/OL20790529W",
+"author_keys": [
+"/authors/OL7648450A"
+],
+"author_names": [
+"Jeffrey D. Sachs"
+],
+"first_publish_year": 2020,
+"lending_edition_s": null,
+"edition_key": [
+"OL28141230M"
+],
+"cover_id": 10083419,
+"cover_edition_key": "OL28141230M"
+},
+"logged_edition": "/books/OL28141230M",
+"logged_date": "2024/03/15, 22:52:11"
+},
+{
+"work": {
+"title": "Scattered",
+"key": "/works/OL8201268W",
+"author_keys": [
+"/authors/OL19937A"
+],
+"author_names": [
+"Gabor Maté"
+],
+"first_publish_year": 1999,
+"lending_edition_s": null,
+"edition_key": [
+"OL45233755M",
+"OL57665806M",
+"OL33575630M",
+"OL29747083M",
+"OL29329639M",
+"OL24749464M",
+"OL6877696M",
+"OL7695028M",
+"OL31946M",
+"OL24277658M",
+"OL23244066M",
+"OL22363990M",
+"OL25440810M",
+"OL7590798M"
+],
+"cover_id": 296952,
+"cover_edition_key": "OL7590798M"
+},
+"logged_edition": "/books/OL23244066M",
+"logged_date": "2024/02/14, 07:03:19"
+},
+{
+"work": {
+"title": "Think on These Things",
+"key": "/works/OL275357W",
+"author_keys": [
+"/authors/OL43148A"
+],
+"author_names": [
+"Jiddu Krishnamurti"
+],
+"first_publish_year": 1964,
+"lending_edition_s": null,
+"edition_key": [
+"OL7281990M",
+"OL9236697M",
+"OL21138043M",
+"OL21417446M",
+"OL7284360M",
+"OL9239067M"
+],
+"cover_id": 39844,
+"cover_edition_key": "OL9239067M"
+},
+"logged_edition": "/books/OL9239067M",
+"logged_date": "2024/02/12, 01:36:54"
+},
+{
+"work": {
+"title": "Race in America",
+"key": "/works/OL20769715W",
+"author_keys": [
+"/authors/OL3392352A",
+"/authors/OL2735377A"
+],
+"author_names": [
+"Matthew Desmond",
+"Mustafa Emirbayer"
+],
+"first_publish_year": 2015,
+"lending_edition_s": null,
+"edition_key": [
+"OL29855453M",
+"OL59727038M",
+"OL28107625M",
+"OL29856199M",
+"OL57758312M",
+"OL29541938M",
+"OL57523404M",
+"OL29745273M",
+"OL46103087M"
+],
+"cover_id": 12915107,
+"cover_edition_key": "OL28107625M"
+},
+"logged_edition": null,
+"logged_date": "2024/02/04, 18:12:13"
+},
+{
+"work": {
+"title": "Poverty, by America",
+"key": "/works/OL28357053W",
+"author_keys": [
+"/authors/OL3392352A"
+],
+"author_names": [
+"Matthew Desmond"
+],
+"first_publish_year": 2023,
+"lending_edition_s": null,
+"edition_key": [
+"OL59727030M",
+"OL59727029M",
+"OL51104731M",
+"OL51045206M",
+"OL48279676M",
+"OL39280062M",
+"OL39138604M",
+"OL38918072M",
+"OL38812233M"
+],
+"cover_id": 13239320,
+"cover_edition_key": "OL38918072M"
+},
+"logged_edition": "/books/OL38918072M",
+"logged_date": "2024/02/04, 15:59:26"
+},
+{
+"work": {
+"title": "Twilight of the Idols and The Antichrist",
+"key": "/works/OL98127W",
+"author_keys": [
+"/authors/OL20157A"
+],
+"author_names": [
+"Friedrich Nietzsche"
+],
+"first_publish_year": 1969,
+"lending_edition_s": null,
+"edition_key": [
+"OL7355304M",
+"OL18528170M",
+"OL7355157M",
+"OL7639315M",
+"OL9438194M",
+"OL21826785M"
+],
+"cover_id": 104061,
+"cover_edition_key": "OL7355304M"
+},
+"logged_edition": "/books/OL7639315M",
+"logged_date": "2024/01/27, 22:51:01"
+},
+{
+"work": {
+"title": "Comprehension",
+"key": "/works/OL2691723W",
+"author_keys": [
+"/authors/OL393321A"
+],
+"author_names": [
+"Walter Kintsch"
+],
+"first_publish_year": 1998,
+"lending_edition_s": null,
+"edition_key": [
+"OL679885M"
+],
+"cover_id": 350670,
+"cover_edition_key": "OL679885M"
+},
+"logged_edition": "/books/OL679885M",
+"logged_date": "2024/01/18, 18:36:59"
+},
+{
+"work": {
+"title": "Schooling in Capitalist America",
+"key": "/works/OL1618837W",
+"author_keys": [
+"/authors/OL233425A",
+"/authors/OL2766183A",
+"/authors/OL13541542A",
+"/authors/OL13683870A"
+],
+"author_names": [
+"Samuel S. Bowles",
+"Herbert M. Gintis",
+"Samuel Bowles",
+"Herbert Gintis"
+],
+"first_publish_year": 1976,
+"lending_edition_s": "OL5187762M",
+"edition_key": [
+"OL51754552M",
+"OL28927105M",
+"OL5187762M",
+"OL37397990M",
+"OL21331639M",
+"OL7594253M",
+"OL21456716M",
+"OL22110053M",
+"OL25025340M",
+"OL43192566M"
+],
+"cover_id": 9798724,
+"cover_edition_key": "OL5187762M"
+},
+"logged_edition": null,
+"logged_date": "2023/12/16, 00:42:16"
+},
+{
+"work": {
+"title": "Inventing Temperature",
+"key": "/works/OL8004810W",
+"author_keys": [
+"/authors/OL2664537A"
+],
+"author_names": [
+"Hasok Chang"
+],
+"first_publish_year": 2004,
+"lending_edition_s": null,
+"edition_key": [
+"OL58885733M",
+"OL40407797M",
+"OL33985256M",
+"OL9461616M",
+"OL7391015M"
+],
+"cover_id": 1129026,
+"cover_edition_key": "OL9461616M"
+},
+"logged_edition": "/books/OL9461616M",
+"logged_date": "2023/12/12, 01:27:00"
+},
+{
+"work": {
+"title": "Chasing the Scream",
+"key": "/works/OL17104285W",
+"author_keys": [
+"/authors/OL1544747A"
+],
+"author_names": [
+"Johann Hari"
+],
+"first_publish_year": 2015,
+"lending_edition_s": null,
+"edition_key": [
+"OL27174973M",
+"OL28125320M",
+"OL29251113M",
+"OL29257289M",
+"OL29403621M",
+"OL48658244M",
+"OL26885938M",
+"OL25674586M"
+],
+"cover_id": 12622416,
+"cover_edition_key": "OL29251113M"
+},
+"logged_edition": "/books/OL27174973M",
+"logged_date": "2023/12/09, 04:02:58"
+},
+{
+"work": {
+"title": "Łańcuchy rytuałów interakcyjnych",
+"key": "/works/OL24248099W",
+"author_keys": [
+"/authors/OL26537A"
+],
+"author_names": [
+"Randall Collins"
+],
+"first_publish_year": 2011,
+"lending_edition_s": "OL32077082M",
+"edition_key": [
+"OL32077082M"
+],
+"cover_id": 10729390,
+"cover_edition_key": "OL32077082M"
+},
+"logged_edition": "/books/OL32077082M",
+"logged_date": "2023/10/01, 01:33:24"
+},
+{
+"work": {
+"title": "Robert A. Heinlein",
+"key": "/works/OL4807908W",
+"author_keys": [
+"/authors/OL1012484A"
+],
+"author_names": [
+"J. Daniel Gifford"
+],
+"first_publish_year": 2000,
+"lending_edition_s": "OL6798157M",
+"edition_key": [
+"OL6798157M"
+],
+"cover_id": 733917,
+"cover_edition_key": "OL6798157M"
+},
+"logged_edition": "/books/OL6798157M",
+"logged_date": "2023/09/24, 15:36:57"
+},
+{
+"work": {
+"title": "Industrializing knowledge",
+"key": "/works/OL18878191W",
+"author_keys": [
+"/authors/OL416138A",
+"/authors/OL583805A",
+"/authors/OL896504A"
+],
+"author_names": [
+"Lewis M. Branscomb",
+"Fumio Kodama",
+"Richard Florida"
+],
+"first_publish_year": 1999,
+"lending_edition_s": "OL33099M",
+"edition_key": [
+"OL53274873M",
+"OL9413780M",
+"OL33099M"
+],
+"cover_id": 1153608,
+"cover_edition_key": "OL33099M"
+},
+"logged_edition": "/books/OL33099M",
+"logged_date": "2023/07/10, 17:22:25"
+},
+{
+"work": {
+"title": "The Signal and the Noise",
+"key": "/works/OL16700318W",
+"author_keys": [
+"/authors/OL7150779A"
+],
+"author_names": [
+"Nate Silver"
+],
+"first_publish_year": 2012,
+"lending_edition_s": null,
+"edition_key": [
+"OL38511150M",
+"OL26396803M",
+"OL25434499M",
+"OL25372566M",
+"OL27725010M",
+"OL35366530M",
+"OL27510543M",
+"OL47140239M",
+"OL38807715M",
+"OL25430469M"
+],
+"cover_id": 7256893,
+"cover_edition_key": "OL25372566M"
+},
+"logged_edition": "/books/OL25372566M",
+"logged_date": "2023/07/06, 15:14:07"
+},
+{
+"work": {
+"title": "Culture Warlords",
+"key": "/works/OL20908441W",
+"author_keys": [
+"/authors/OL8000431A"
+],
+"author_names": [
+"Talia Lavin"
+],
+"first_publish_year": 2020,
+"lending_edition_s": null,
+"edition_key": [
+"OL29862853M",
+"OL30623755M",
+"OL31982614M",
+"OL36017794M",
+"OL36753110M",
+"OL28322602M",
+"OL31444085M",
+"OL36757822M"
+],
+"cover_id": 10252027,
+"cover_edition_key": "OL28322602M"
+},
+"logged_edition": "/books/OL28322602M",
+"logged_date": "2023/06/29, 11:32:52"
+},
+{
+"work": {
+"title": "Seeing Nature",
+"key": "/works/OL8908351W",
+"author_keys": [
+"/authors/OL3072126A"
+],
+"author_names": [
+"Paul Krafel"
+],
+"first_publish_year": 1999,
+"lending_edition_s": null,
+"edition_key": [
+"OL8713906M"
+],
+"cover_id": 938184,
+"cover_edition_key": "OL8713906M"
+},
+"logged_edition": "/books/OL8713906M",
+"logged_date": "2023/06/29, 11:32:44"
+},
+{
+"work": {
+"title": "Scarcity",
+"key": "/works/OL19969724W",
+"author_keys": [
+"/authors/OL5332001A"
+],
+"author_names": [
+"Sendhil Mullainathan"
+],
+"first_publish_year": 2013,
+"lending_edition_s": null,
+"edition_key": [
+"OL29222315M",
+"OL40406909M",
+"OL38715913M",
+"OL34863356M",
+"OL27581498M",
+"OL27560276M",
+"OL27149925M"
+],
+"cover_id": 9896983,
+"cover_edition_key": "OL27149925M"
+},
+"logged_edition": "/books/OL27149925M",
+"logged_date": "2023/06/25, 18:00:48"
+},
+{
+"work": {
+"title": "Codependent No More and Beyond Codependency",
+"key": "/works/OL45913W",
+"author_keys": [
+"/authors/OL34190A"
+],
+"author_names": [
+"Melody Beattie"
+],
+"first_publish_year": 1989,
+"lending_edition_s": "OL20942410M",
+"edition_key": [
+"OL9245570M",
+"OL20942410M",
+"OL7290865M"
+],
+"cover_id": 12679356,
+"cover_edition_key": "OL20942410M"
+},
+"logged_edition": null,
+"logged_date": "2023/06/08, 21:02:58"
+},
+{
+"work": {
+"title": "The Art of Community",
+"key": "/works/OL15058799W",
+"author_keys": [
+"/authors/OL2654203A"
+],
+"author_names": [
+"Jono Bacon"
+],
+"first_publish_year": 2009,
+"lending_edition_s": "OL25379845M",
+"edition_key": [
+"OL25379845M",
+"OL23747519M",
+"OL45209952M",
+"OL36717692M",
+"OL36708559M",
+"OL29138815M",
+"OL24194264M"
+],
+"cover_id": 8619368,
+"cover_edition_key": "OL24194264M"
+},
+"logged_edition": "/books/OL24194264M",
+"logged_date": "2023/05/14, 19:04:54"
+},
+{
+"work": {
+"title": "The Culture Map",
+"key": "/works/OL19982879W",
+"author_keys": [
+"/authors/OL7596249A"
+],
+"author_names": [
+"Erin Meyer"
+],
+"first_publish_year": 2014,
+"lending_edition_s": null,
+"edition_key": [
+"OL36724426M",
+"OL34902622M",
+"OL34866658M",
+"OL34516931M",
+"OL32535648M",
+"OL32205199M",
+"OL31987628M",
+"OL27163013M"
+],
+"cover_id": 10854287,
+"cover_edition_key": "OL32205199M"
+},
+"logged_edition": "/books/OL27163013M",
+"logged_date": "2023/05/07, 03:12:55"
+},
+{
+"work": {
+"title": "Siddhartha",
+"key": "/works/OL872932W",
+"author_keys": [
+"/authors/OL76437A"
+],
+"author_names": [
+"Hermann Hesse"
+],
+"first_publish_year": 1922,
+"lending_edition_s": "OL6666707M",
+"edition_key": [
+"OL52263574M",
+"OL50983593M",
+"OL50983590M",
+"OL50559841M",
+"OL39469409M",
+"OL39812327M",
+"OL38560380M",
+"OL27280898M",
+"OL39358874M",
+"OL39562587M",
+"OL39660465M",
+"OL39701453M",
+"OL39710720M",
+"OL40296741M",
+"OL40662159M",
+"OL40806887M",
+"OL42274501M",
+"OL7817923M",
+"OL39813723M",
+"OL38215604M",
+"OL37041992M",
+"OL32141821M",
+"OL32141820M",
+"OL30941630M",
+"OL31975237M",
+"OL32035057M",
+"OL32578046M",
+"OL32593096M",
+"OL32982351M",
+"OL29945445M",
+"OL28124311M",
+"OL27820962M",
+"OL27824597M",
+"OL27990200M",
+"OL28124805M",
+"OL28241596M",
+"OL28425847M",
+"OL28924995M",
+"OL28941624M",
+"OL29269956M",
+"OL29477408M",
+"OL30078649M",
+"OL30175430M",
+"OL30312382M",
+"OL27603344M",
+"OL27301619M",
+"OL27136004M",
+"OL27087519M",
+"OL27348755M",
+"OL27391207M",
+"OL27429571M",
+"OL27429701M",
+"OL27430585M",
+"OL27430644M",
+"OL27431099M",
+"OL27431743M",
+"OL27464073M",
+"OL27471792M",
+"OL27569188M",
+"OL27579393M",
+"OL27597264M",
+"OL27087518M",
+"OL26919512M",
+"OL26762568M",
+"OL26339938M",
+"OL26122848M",
+"OL25573120M",
+"OL25564440M",
+"OL12985148M",
+"OL12730721M",
+"OL9501210M",
+"OL7652749M",
+"OL9525932M",
+"OL8472132M",
+"OL11809710M",
+"OL11823263M",
+"OL24292333M",
+"OL11758299M",
+"OL9050115M",
+"OL9051266M",
+"OL7600770M",
+"OL21563322M",
+"OL7817241M",
+"OL8735940M",
+"OL13362128M",
+"OL8586639M",
+"OL10925210M",
+"OL9172284M",
+"OL22123875M",
+"OL19963631M",
+"OL9146096M",
+"OL24283862M",
+"OL9199761M",
+"OL9200402M",
+"OL9175496M",
+"OL36680198M",
+"OL9050149M",
+"OL26236184M",
+"OL13057612M",
+"OL20260956M",
+"OL15232736M",
+"OL15979990M",
+"OL10416412M",
+"OL23248426M",
+"OL13538402M",
+"OL7820212M",
+"OL21124055M",
+"OL21265353M",
+"OL10370557M",
+"OL10370449M",
+"OL13057447M",
+"OL10416735M",
+"OL5856592M",
+"OL5929900M",
+"OL23575711M",
+"OL24339138M",
+"OL10416629M",
+"OL10487533M",
+"OL11558661M",
+"OL8276686M",
+"OL14437640M",
+"OL23315509M",
+"OL12342027M",
+"OL8779914M",
+"OL12342026M",
+"OL22859411M",
+"OL6102385M",
+"OL22859421M",
+"OL13748744M",
+"OL9138536M",
+"OL7265806M",
+"OL9050750M",
+"OL11974885M",
+"OL6095625M",
+"OL8788585M",
+"OL11346343M",
+"OL11348740M",
+"OL12286643M",
+"OL6784209M",
+"OL13962712M",
+"OL22098952M",
+"OL11551955M",
+"OL10416537M",
+"OL23069420M",
+"OL23014552M",
+"OL14468650M",
+"OL369583M",
+"OL21790880M",
+"OL24290155M",
+"OL20401804M",
+"OL371051M",
+"OL8845948M",
+"OL16269292M",
+"OL15468795M",
+"OL12368117M",
+"OL20874895M",
+"OL18285358M",
+"OL7360996M",
+"OL23319744M",
+"OL4053961M",
+"OL5119036M",
+"OL18194868M",
+"OL24295618M",
+"OL6666707M",
+"OL24292777M",
+"OL380701M",
+"OL13975507M",
+"OL16383703M",
+"OL8361662M",
+"OL22838069M",
+"OL22607435M",
+"OL24283513M",
+"OL8196490M",
+"OL1746752M",
+"OL19749545M",
+"OL13239688M",
+"OL13057498M",
+"OL11974867M",
+"OL18668922M",
+"OL24288125M",
+"OL13709477M",
+"OL19038790M",
+"OL21838346M",
+"OL9220520M",
+"OL8491316M",
+"OL23988493M",
+"OL7861639M",
+"OL8660008M",
+"OL23775447M",
+"OL24061005M",
+"OL24058803M",
+"OL7699721M",
+"OL24628150M",
+"OL22205214M",
+"OL24930066M",
+"OL8814955M",
+"OL24952820M",
+"OL24432656M",
+"OL22734886M",
+"OL23088642M",
+"OL23100556M",
+"OL23230940M",
+"OL23071138M",
+"OL22950177M",
+"OL23045841M"
+],
+"cover_id": 6562535,
+"cover_edition_key": "OL21265353M"
+},
+"logged_edition": null,
+"logged_date": "2023/05/02, 03:00:23"
+},
+{
+"work": {
+"title": "Boundaries",
+"key": "/works/OL28480W",
+"author_keys": [
+"/authors/OL26446A",
+"/authors/OL451780A"
+],
+"author_names": [
+"Henry Cloud",
+"John Sims Townsend"
+],
+"first_publish_year": 1992,
+"lending_edition_s": null,
+"edition_key": [
+"OL10359627M",
+"OL9842317M",
+"OL27537761M",
+"OL27538432M",
+"OL10360043M",
+"OL8481361M",
+"OL9515669M",
+"OL9710555M",
+"OL44095167M",
+"OL40293709M",
+"OL24298144M",
+"OL1704290M",
+"OL3688164M",
+"OL3688009M"
+],
+"cover_id": 1988537,
+"cover_edition_key": "OL3688009M"
+},
+"logged_edition": null,
+"logged_date": "2023/04/26, 23:37:34"
+},
+{
+"work": {
+"title": "The Goldfinch",
+"key": "/works/OL16809803W",
+"author_keys": [
+"/authors/OL841112A",
+"/authors/OL15020935A"
+],
+"author_names": [
+"Donna Tartt",
+"Katia Benovich"
+],
+"first_publish_year": 2013,
+"lending_edition_s": null,
+"edition_key": [
+"OL59742038M",
+"OL59468694M",
+"OL51367321M",
+"OL27809989M",
+"OL47792272M",
+"OL47350502M",
+"OL47189405M",
+"OL47189406M",
+"OL47189407M",
+"OL35664806M",
+"OL35381369M",
+"OL27462705M",
+"OL26585091M",
+"OL25444484M",
+"OL25443633M",
+"OL31859881M",
+"OL25441808M",
+"OL44157273M",
+"OL44249725M",
+"OL48189277M",
+"OL40295248M",
+"OL37926183M",
+"OL27496937M",
+"OL27224982M",
+"OL27224981M",
+"OL27224980M",
+"OL27224979M",
+"OL27191085M",
+"OL27164724M",
+"OL32046947M",
+"OL26922514M",
+"OL32797532M",
+"OL34608056M",
+"OL34605166M",
+"OL34604251M",
+"OL26752921M",
+"OL27510562M",
+"OL27291891M",
+"OL27738220M",
+"OL26917978M",
+"OL25434599M",
+"OL25449084M"
+],
+"cover_id": 8771366,
+"cover_edition_key": "OL27291891M"
+},
+"logged_edition": null,
+"logged_date": "2023/04/26, 00:17:32"
+},
+{
+"work": {
+"title": "Toyota production system",
+"key": "/works/OL4650730W",
+"author_keys": [
+"/authors/OL955805A"
+],
+"author_names": [
+"Taiichi Ōno"
+],
+"first_publish_year": 1988,
+"lending_edition_s": null,
+"edition_key": [
+"OL2407711M"
+],
+"cover_id": 705451,
+"cover_edition_key": "OL2407711M"
+},
+"logged_edition": "/books/OL2407711M",
+"logged_date": "2023/04/19, 20:39:39"
+},
+{
+"work": {
+"title": "The White Man's Burden",
+"key": "/works/OL7989576W",
+"author_keys": [
+"/authors/OL258447A"
+],
+"author_names": [
+"William Russell Easterly"
+],
+"first_publish_year": 2006,
+"lending_edition_s": null,
+"edition_key": [
+"OL3430489M",
+"OL7361742M",
+"OL24252382M",
+"OL23942709M"
+],
+"cover_id": 111465,
+"cover_edition_key": "OL7361742M"
+},
+"logged_edition": null,
+"logged_date": "2023/01/11, 22:52:25"
+},
+{
+"work": {
+"title": "Dead aid",
+"key": "/works/OL13758524W",
+"author_keys": [
+"/authors/OL6600497A"
+],
+"author_names": [
+"Dambisa Moyo"
+],
+"first_publish_year": 2009,
+"lending_edition_s": null,
+"edition_key": [
+"OL23145742M"
+],
+"cover_id": 6293811,
+"cover_edition_key": "OL23145742M"
+},
+"logged_edition": "/books/OL23145742M",
+"logged_date": "2023/01/11, 22:50:51"
+},
+{
+"work": {
+"title": "The Beginning of Infinity",
+"key": "/works/OL4325174W",
+"author_keys": [
+"/authors/OL384038A"
+],
+"author_names": [
+"David Deutsch"
+],
+"first_publish_year": 2008,
+"lending_edition_s": "OL32128114M",
+"edition_key": [
+"OL32128114M",
+"OL24822868M",
+"OL10096639M",
+"OL32236563M",
+"OL32701281M",
+"OL35235308M",
+"OL38801034M",
+"OL11250963M"
+],
+"cover_id": 8622269,
+"cover_edition_key": "OL10096639M"
+},
+"logged_edition": "/books/OL24822868M",
+"logged_date": "2023/01/10, 05:39:08"
+},
+{
+"work": {
+"title": "Active Inference",
+"key": "/works/OL25454697W",
+"author_keys": [
+"/authors/OL7390605A",
+"/authors/OL9617972A",
+"/authors/OL3262151A"
+],
+"author_names": [
+"Thomas Parr",
+"Giovanni Pezzulo",
+"Karl J. Friston"
+],
+"first_publish_year": 2022,
+"lending_edition_s": null,
+"edition_key": [
+"OL57594141M",
+"OL34133585M"
+],
+"cover_id": null,
+"cover_edition_key": null
+},
+"logged_edition": "/books/OL34133585M",
+"logged_date": "2023/01/10, 01:03:57"
+},
+{
+"work": {
+"title": "How not to hate your husband after kids",
+"key": "/works/OL20050042W",
+"author_keys": [
+"/authors/OL2630730A"
+],
+"author_names": [
+"Jancee Dunn"
+],
+"first_publish_year": 2017,
+"lending_edition_s": null,
+"edition_key": [
+"OL40435459M",
+"OL33582928M",
+"OL27378138M",
+"OL27230065M",
+"OL27400547M",
+"OL28643530M",
+"OL26708121M",
+"OL29744197M"
+],
+"cover_id": 8841371,
+"cover_edition_key": "OL27378138M"
+},
+"logged_edition": "/books/OL27378138M",
+"logged_date": "2023/01/08, 08:57:27"
+},
+{
+"work": {
+"title": "Selfish reasons to have more kids",
+"key": "/works/OL15521255W",
+"author_keys": [
+"/authors/OL2770193A"
+],
+"author_names": [
+"Bryan Caplan"
+],
+"first_publish_year": 2011,
+"lending_edition_s": null,
+"edition_key": [
+"OL24479408M"
+],
+"cover_id": 9550372,
+"cover_edition_key": "OL24479408M"
+},
+"logged_edition": "/books/OL24479408M",
+"logged_date": "2023/01/08, 04:39:46"
+},
+{
+"work": {
+"title": "Book of Boundaries",
+"key": "/works/OL27852587W",
+"author_keys": [
+"/authors/OL10393974A"
+],
+"author_names": [
+"Melissa Urban"
+],
+"first_publish_year": 2022,
+"lending_edition_s": null,
+"edition_key": [
+"OL49324145M",
+"OL42675144M",
+"OL38333525M",
+"OL38331557M",
+"OL38067919M",
+"OL38067833M"
+],
+"cover_id": 12973122,
+"cover_edition_key": "OL38067833M"
+},
+"logged_edition": "/books/OL38067833M",
+"logged_date": "2023/01/05, 21:42:22"
+},
+{
+"work": {
+"title": "Medieval technology and social change",
+"key": "/works/OL6689161W",
+"author_keys": [
+"/authors/OL1808540A"
+],
+"author_names": [
+"Lynn Townsend White"
+],
+"first_publish_year": 1962,
+"lending_edition_s": null,
+"edition_key": [
+"OL23318308M",
+"OL14397610M",
+"OL14622464M",
+"OL13526429M",
+"OL20678395M",
+"OL21251281M",
+"OL19774162M",
+"OL5845194M",
+"OL14260421M",
+"OL14610728M",
+"OL21135272M"
+],
+"cover_id": 9578569,
+"cover_edition_key": "OL19774162M"
+},
+"logged_edition": "/books/OL19774162M",
+"logged_date": "2023/01/04, 23:30:16"
+},
+{
+"work": {
+"title": "The lives of a cell",
+"key": "/works/OL1753902W",
+"author_keys": [
+"/authors/OL203470A"
+],
+"author_names": [
+"Lewis Thomas"
+],
+"first_publish_year": 1974,
+"lending_edition_s": null,
+"edition_key": [
+"OL19999222M",
+"OL4554110M",
+"OL7818464M",
+"OL5424644M",
+"OL7821485M",
+"OL16642169M",
+"OL8105485M",
+"OL11067144M",
+"OL7798244M",
+"OL15543059M"
+],
+"cover_id": 6629513,
+"cover_edition_key": "OL15543059M"
+},
+"logged_edition": "/books/OL4554110M",
+"logged_date": "2023/01/04, 23:30:09"
+},
+{
+"work": {
+"title": "The Four Agreements",
+"key": "/works/OL27203W",
+"author_keys": [
+"/authors/OL26273A"
+],
+"author_names": [
+"Don Miguel Ruiz"
+],
+"first_publish_year": 1997,
+"lending_edition_s": "OL12112215M",
+"edition_key": [
+"OL47304083M",
+"OL46982526M",
+"OL27906485M",
+"OL12112215M",
+"OL37756284M",
+"OL11761376M",
+"OL8674394M",
+"OL20337821M",
+"OL16650876M",
+"OL672225M",
+"OL40412M",
+"OL8674406M"
+],
+"cover_id": 924521,
+"cover_edition_key": "OL672225M"
+},
+"logged_edition": "/books/OL672225M",
+"logged_date": "2023/01/04, 23:16:32"
+},
+{
+"work": {
+"title": "Superintelligence",
+"key": "/works/OL17319280W",
+"author_keys": [
+"/authors/OL2699987A"
+],
+"author_names": [
+"Nick Bostrom"
+],
+"first_publish_year": 2014,
+"lending_edition_s": null,
+"edition_key": [
+"OL30690481M",
+"OL46050325M",
+"OL26355628M",
+"OL35692641M",
+"OL35669270M",
+"OL35692643M",
+"OL26411066M",
+"OL27424351M",
+"OL25894198M",
+"OL32783994M",
+"OL29709176M"
+],
+"cover_id": 8039542,
+"cover_edition_key": "OL26355628M"
+},
+"logged_edition": "/books/OL26411066M",
+"logged_date": "2023/01/03, 05:02:15"
+},
+{
+"work": {
+"title": "The Inevitable",
+"key": "/works/OL17591698W",
+"author_keys": [
+"/authors/OL1003497A"
+],
+"author_names": [
+"Kevin Kelly"
+],
+"first_publish_year": 2016,
+"lending_edition_s": null,
+"edition_key": [
+"OL49214529M",
+"OL26194955M"
+],
+"cover_id": 7879217,
+"cover_edition_key": "OL26194955M"
+},
+"logged_edition": "/books/OL26194955M",
+"logged_date": "2023/01/03, 05:01:34"
+},
+{
+"work": {
+"title": "The evolution of useful things",
+"key": "/works/OL112183W",
+"author_keys": [
+"/authors/OL20433A"
+],
+"author_names": [
+"Henry Petroski"
+],
+"first_publish_year": 1992,
+"lending_edition_s": null,
+"edition_key": [
+"OL1558589M",
+"OL1398731M",
+"OL22108287M",
+"OL15189028M",
+"OL36639779M",
+"OL15189107M"
+],
+"cover_id": 5299682,
+"cover_edition_key": "OL15189028M"
+},
+"logged_edition": "/books/OL15189028M",
+"logged_date": "2023/01/02, 21:34:13"
+},
+{
+"work": {
+"title": "Black hole focus",
+"key": "/works/OL19987522W",
+"author_keys": [
+"/authors/OL7597373A"
+],
+"author_names": [
+"Isaiah Hankel"
+],
+"first_publish_year": 2014,
+"lending_edition_s": null,
+"edition_key": [
+"OL27167643M",
+"OL29228754M",
+"OL29229632M"
+],
+"cover_id": 10989974,
+"cover_edition_key": "OL27167643M"
+},
+"logged_edition": "/books/OL27167643M",
+"logged_date": "2023/01/02, 21:10:18"
+},
+{
+"work": {
+"title": "Out of control",
+"key": "/works/OL1952087W",
+"author_keys": [
+"/authors/OL234120A"
+],
+"author_names": [
+"Kevin Kelly"
+],
+"first_publish_year": 1994,
+"lending_edition_s": null,
+"edition_key": [
+"OL1079302M",
+"OL7407570M",
+"OL32241490M",
+"OL24930969M",
+"OL15186419M",
+"OL18511934M"
+],
+"cover_id": 8238728,
+"cover_edition_key": "OL1079302M"
+},
+"logged_edition": "/books/OL1079302M",
+"logged_date": "2023/01/02, 21:09:51"
+},
+{
+"work": {
+"title": "Good Inside",
+"key": "/works/OL26876258W",
+"author_keys": [
+"/authors/OL9742729A"
+],
+"author_names": [
+"Becky Kennedy"
+],
+"first_publish_year": 2022,
+"lending_edition_s": null,
+"edition_key": [
+"OL50782083M",
+"OL36441587M",
+"OL37341240M",
+"OL36484645M"
+],
+"cover_id": 13124216,
+"cover_edition_key": "OL36484645M"
+},
+"logged_edition": "/books/OL36484645M",
+"logged_date": "2023/01/01, 19:55:22"
+},
+{
+"work": {
+"title": "Working Backwards",
+"key": "/works/OL20924654W",
+"author_keys": [
+"/authors/OL8009377A",
+"/authors/OL8009378A"
+],
+"author_names": [
+"Colin Bryar",
+"Bill Carr"
+],
+"first_publish_year": 2021,
+"lending_edition_s": null,
+"edition_key": [
+"OL28349624M",
+"OL30691728M",
+"OL29535481M",
+"OL32939057M",
+"OL30009387M",
+"OL38326193M",
+"OL31957562M"
+],
+"cover_id": 10297403,
+"cover_edition_key": "OL28349624M"
+},
+"logged_edition": "/books/OL28349624M",
+"logged_date": "2023/01/01, 18:14:43"
+},
+{
+"work": {
+"title": "The Dispossessed",
+"key": "/works/OL59863W",
+"author_keys": [
+"/authors/OL31353A"
+],
+"author_names": [
+"Ursula K. Le Guin"
+],
+"first_publish_year": 1974,
+"lending_edition_s": null,
+"edition_key": [
+"OL60773020M",
+"OL58812494M",
+"OL58812488M",
+"OL57571151M",
+"OL52837717M",
+"OL52275922M",
+"OL51630756M",
+"OL50242462M",
+"OL45944192M",
+"OL30902548M",
+"OL39803526M",
+"OL47221190M",
+"OL29157323M",
+"OL27264209M",
+"OL19708824M",
+"OL51647934M",
+"OL51647926M",
+"OL26210900M",
+"OL26210903M",
+"OL31967478M",
+"OL47302049M",
+"OL35658826M",
+"OL27296843M",
+"OL48157414M",
+"OL43348582M",
+"OL37345274M",
+"OL37365287M",
+"OL37369179M",
+"OL37373258M",
+"OL37383550M",
+"OL49196482M",
+"OL48566265M",
+"OL9131943M",
+"OL9131844M",
+"OL35887727M",
+"OL27284167M",
+"OL31935742M",
+"OL24938050M",
+"OL12459858M",
+"OL26782072M",
+"OL12459096M",
+"OL28726802M",
+"OL19645979M",
+"OL25125336M",
+"OL28177120M",
+"OL9002771M",
+"OL28278787M",
+"OL27070865M",
+"OL27029317M",
+"OL27105316M",
+"OL26616104M",
+"OL22131875M",
+"OL21435641M",
+"OL9240948M",
+"OL17767447M",
+"OL9214675M",
+"OL7286241M",
+"OL13572278M",
+"OL21333782M",
+"OL18092578M",
+"OL18548337M",
+"OL5424470M",
+"OL7259960M",
+"OL20188291M",
+"OL23029473M",
+"OL8102246M",
+"OL24249719M",
+"OL18217873M",
+"OL1156124M",
+"OL9241774M",
+"OL7431078M",
+"OL18112210M",
+"OL20294300M",
+"OL3684801M",
+"OL7287067M"
+],
+"cover_id": 6979680,
+"cover_edition_key": "OL25125336M"
+},
+"logged_edition": "/books/OL24938050M",
+"logged_date": "2022/09/08, 02:15:55"
+},
+{
+"work": {
+"title": "The Fountainhead",
+"key": "/works/OL731663W",
+"author_keys": [
+"/authors/OL59188A"
+],
+"author_names": [
+"Ayn Rand"
+],
+"first_publish_year": 1943,
+"lending_edition_s": null,
+"edition_key": [
+"OL35695583M",
+"OL32100180M",
+"OL32162568M",
+"OL34226745M",
+"OL35655719M",
+"OL28352148M",
+"OL29344030M",
+"OL30262786M",
+"OL27111524M",
+"OL7591377M",
+"OL23094114M",
+"OL24512651M",
+"OL7591134M",
+"OL24877134M",
+"OL24646249M",
+"OL24929184M",
+"OL22246829M",
+"OL9221551M",
+"OL1079886M",
+"OL22087629M",
+"OL7572611M",
+"OL21552879M",
+"OL24263787M",
+"OL7571138M",
+"OL6484863M",
+"OL8109057M",
+"OL7882618M",
+"OL9468093M",
+"OL7570914M",
+"OL18200971M",
+"OL10270585M",
+"OL6803445M",
+"OL10270833M",
+"OL19267854M",
+"OL7266837M",
+"OL20701851M",
+"OL7570775M",
+"OL10271271M",
+"OL10270960M",
+"OL7573326M",
+"OL6497667M",
+"OL22573726M",
+"OL1662623M",
+"OL7571613M",
+"OL19361608M",
+"OL23766706M",
+"OL16821186M",
+"OL22086809M",
+"OL5604288M",
+"OL8664012M",
+"OL13748345M",
+"OL22365777M",
+"OL7571425M",
+"OL7570552M",
+"OL7591109M",
+"OL23275040M",
+"OL2715700M",
+"OL15195717M",
+"OL23766707M",
+"OL7882328M",
+"OL12800487M"
+],
+"cover_id": 6767765,
+"cover_edition_key": null
+},
+"logged_edition": "/books/OL16821186M",
+"logged_date": "2022/08/30, 19:23:08"
+},
+{
+"work": {
+"title": "Hood Feminism",
+"key": "/works/OL20652336W",
+"author_keys": [
+"/authors/OL7940900A"
+],
+"author_names": [
+"Mikki Kendall"
+],
+"first_publish_year": 2020,
+"lending_edition_s": null,
+"edition_key": [
+"OL30521448M",
+"OL27925840M",
+"OL32014582M",
+"OL59616031M",
+"OL59616033M",
+"OL28363171M",
+"OL29820739M",
+"OL28220894M",
+"OL32237215M"
+],
+"cover_id": 9295645,
+"cover_edition_key": "OL27925840M"
+},
+"logged_edition": "/books/OL32014582M",
+"logged_date": "2022/08/15, 02:44:41"
+},
+{
+"work": {
+"title": "The Shallows",
+"key": "/works/OL15297392W",
+"author_keys": [
+"/authors/OL3382924A"
+],
+"author_names": [
+"Nicholas Carr"
+],
+"first_publish_year": 2010,
+"lending_edition_s": null,
+"edition_key": [
+"OL26428782M",
+"OL29148866M",
+"OL29592500M",
+"OL29818205M",
+"OL29826452M",
+"OL32099082M",
+"OL32413732M",
+"OL25098860M",
+"OL24099036M",
+"OL24438036M",
+"OL25292375M",
+"OL24604736M",
+"OL24330457M",
+"OL25374425M"
+],
+"cover_id": 6458532,
+"cover_edition_key": null
+},
+"logged_edition": "/books/OL25292375M",
+"logged_date": "2022/08/08, 21:10:24"
+},
+{
+"work": {
+"title": "Genesis of Technoscientific Revolutions",
+"key": "/works/OL25315563W",
+"author_keys": [
+"/authors/OL8064003A",
+"/authors/OL836648A"
+],
+"author_names": [
+"Venkatesh Narayanamurti",
+"Jeffrey Y. Tsao"
+],
+"first_publish_year": 2021,
+"lending_edition_s": null,
+"edition_key": [
+"OL34984710M",
+"OL33903952M"
+],
+"cover_id": 12820184,
+"cover_edition_key": "OL33903952M"
+},
+"logged_edition": null,
+"logged_date": "2022/07/15, 00:22:16"
+},
+{
+"work": {
+"title": "In the Light of What We Know",
+"key": "/works/OL19350614W",
+"author_keys": [
+"/authors/OL7486427A"
+],
+"author_names": [
+"Zia Haider Rahman"
+],
+"first_publish_year": 2014,
+"lending_edition_s": null,
+"edition_key": [
+"OL47694293M",
+"OL26807352M",
+"OL27520808M",
+"OL37402821M"
+],
+"cover_id": 8463059,
+"cover_edition_key": "OL26807352M"
+},
+"logged_edition": "/books/OL27520808M",
+"logged_date": "2022/07/14, 00:54:06"
+},
+{
+"work": {
+"title": "Adult children of emotionally immature parents",
+"key": "/works/OL20006178W",
+"author_keys": [
+"/authors/OL2885887A",
+"/authors/OL7986424A",
+"/authors/OL2865664A",
+"/authors/OL9143403A",
+"/authors/OL9117482A",
+"/authors/OL7638641A"
+],
+"author_names": [
+"Lindsay C. Gibson",
+"Lindsay C. Gibson PsyD",
+"Marguerite Gavin",
+"Lindsay C Gibson",
+"Gavin Marguerite",
+"Lindsay Gibson"
+],
+"first_publish_year": 2015,
+"lending_edition_s": null,
+"edition_key": [
+"OL57759582M",
+"OL56226529M",
+"OL55775838M",
+"OL33876772M",
+"OL32161702M",
+"OL28279496M",
+"OL44170891M",
+"OL32267446M",
+"OL32005566M",
+"OL27186268M"
+],
+"cover_id": 11301956,
+"cover_edition_key": null
+},
+"logged_edition": "/books/OL27186268M",
+"logged_date": "2022/07/01, 19:45:50"
+},
+{
+"work": {
+"title": "The 4 disciplines of execution",
+"key": "/works/OL16465202W",
+"author_keys": [
+"/authors/OL3878839A"
+],
+"author_names": [
+"Chris McChesney"
+],
+"first_publish_year": 2012,
+"lending_edition_s": null,
+"edition_key": [
+"OL27625001M",
+"OL27625150M",
+"OL29090512M",
+"OL27621178M",
+"OL25173840M",
+"OL27700343M",
+"OL29609346M"
+],
+"cover_id": 9136687,
+"cover_edition_key": "OL27700343M"
+},
+"logged_edition": "/books/OL25173840M",
+"logged_date": "2022/06/28, 20:19:25"
+},
+{
+"work": {
+"title": "The divide",
+"key": "/works/OL17754998W",
+"author_keys": [
+"/authors/OL1433756A"
+],
+"author_names": [
+"Matt Taibbi"
+],
+"first_publish_year": 2014,
+"lending_edition_s": null,
+"edition_key": [
+"OL29187701M",
+"OL26352859M",
+"OL53246664M",
+"OL51027659M"
+],
+"cover_id": 8036079,
+"cover_edition_key": "OL26352859M"
+},
+"logged_edition": "/books/OL26352859M",
+"logged_date": "2022/06/08, 04:10:00"
+},
+{
+"work": {
+"title": "Bronze Age Mindset",
+"key": "/works/OL20870888W",
+"author_keys": [
+"/authors/OL7981636A"
+],
+"author_names": [
+"Bronze Age Pervert"
+],
+"first_publish_year": 2018,
+"lending_edition_s": null,
+"edition_key": [
+"OL28262275M"
+],
+"cover_id": 10190578,
+"cover_edition_key": "OL28262275M"
+},
+"logged_edition": null,
+"logged_date": "2022/05/19, 00:13:35"
+},
+{
+"work": {
+"title": "Atlas Shrugged",
+"key": "/works/OL731735W",
+"author_keys": [
+"/authors/OL59188A"
+],
+"author_names": [
+"Ayn Rand"
+],
+"first_publish_year": 1936,
+"lending_edition_s": null,
+"edition_key": [
+"OL52003244M",
+"OL50528280M",
+"OL32004105M",
+"OL32210722M",
+"OL32213860M",
+"OL32260416M",
+"OL27284860M",
+"OL28435578M",
+"OL24778196M",
+"OL25832348M",
+"OL24298410M",
+"OL18433680M",
+"OL22859732M",
+"OL8663880M",
+"OL7573209M",
+"OL9894187M",
+"OL8109282M",
+"OL7569887M",
+"OL7569724M",
+"OL8663767M",
+"OL6224212M",
+"OL22127316M",
+"OL23766705M",
+"OL15050095M",
+"OL15049998M",
+"OL7599536M",
+"OL9028083M",
+"OL9045262M",
+"OL15440336M",
+"OL12581379M",
+"OL15049921M",
+"OL24260492M",
+"OL8107416M",
+"OL21448587M",
+"OL24590772M",
+"OL8109283M",
+"OL10952732M",
+"OL7589983M",
+"OL24329145M",
+"OL1755735M",
+"OL7591108M",
+"OL8109239M",
+"OL1556406M",
+"OL8109292M",
+"OL18138782M",
+"OL7573911M",
+"OL12581376M",
+"OL7570014M",
+"OL24943539M",
+"OL24739808M",
+"OL7573285M",
+"OL23056898M"
+],
+"cover_id": 1469506,
+"cover_edition_key": "OL8109283M"
+},
+"logged_edition": null,
+"logged_date": "2022/05/11, 19:32:56"
+},
+{
+"work": {
+"title": "Getting to yes",
+"key": "/works/OL1837566W",
+"author_keys": [
+"/authors/OL220090A",
+"/authors/OL2658259A",
+"/authors/OL25374A"
+],
+"author_names": [
+"Roger Drummer Fisher",
+"Bruce Patton",
+"William Ury"
+],
+"first_publish_year": 1981,
+"lending_edition_s": null,
+"edition_key": [
+"OL50501707M",
+"OL7467097M",
+"OL14902326M",
+"OL7660710M",
+"OL18261827M",
+"OL4260851M",
+"OL1552521M",
+"OL21959670M",
+"OL18902004M",
+"OL13895136M",
+"OL24277654M",
+"OL20534888M",
+"OL11074248M",
+"OL22820553M",
+"OL17514055M",
+"OL13850773M",
+"OL22116513M",
+"OL1700766M",
+"OL21095068M",
+"OL3493326M"
+],
+"cover_id": 96165,
+"cover_edition_key": "OL1552521M"
+},
+"logged_edition": null,
+"logged_date": "2022/05/07, 22:33:57"
+},
+{
+"work": {
+"title": "Immune",
+"key": "/works/OL24410778W",
+"author_keys": [
+"/authors/OL9190226A"
+],
+"author_names": [
+"Philipp Dettmer"
+],
+"first_publish_year": 2021,
+"lending_edition_s": null,
+"edition_key": [
+"OL34775768M",
+"OL38241800M",
+"OL36361590M",
+"OL32331876M",
+"OL35666419M"
+],
+"cover_id": 10954401,
+"cover_edition_key": "OL32331876M"
+},
+"logged_edition": null,
+"logged_date": "2022/05/07, 22:15:51"
+},
+{
+"work": {
+"title": "Japan's Imperial Underworlds",
+"key": "/works/OL20592197W",
+"author_keys": [
+"/authors/OL7806211A"
+],
+"author_names": [
+"David R. Ambaras"
+],
+"first_publish_year": 2018,
+"lending_edition_s": null,
+"edition_key": [
+"OL34747923M",
+"OL28730208M",
+"OL27841055M"
+],
+"cover_id": 9233199,
+"cover_edition_key": "OL27841055M"
+},
+"logged_edition": "/books/OL27841055M",
+"logged_date": "2022/04/24, 04:01:50"
+},
+{
+"work": {
+"title": "Made to stick",
+"key": "/works/OL8423528W",
+"author_keys": [
+"/authors/OL2812382A",
+"/authors/OL2812383A"
+],
+"author_names": [
+"Chip Heath",
+"Dan Heath"
+],
+"first_publish_year": 2007,
+"lending_edition_s": null,
+"edition_key": [
+"OL26872446M",
+"OL8363786M",
+"OL25679866M",
+"OL22747124M",
+"OL24270054M",
+"OL24282129M",
+"OL25415844M"
+],
+"cover_id": 7004880,
+"cover_edition_key": "OL22747124M"
+},
+"logged_edition": "/books/OL22747124M",
+"logged_date": "2022/03/29, 11:21:56"
+},
+{
+"work": {
+"title": "Why Fish Don't Exist",
+"key": "/works/OL20732649W",
+"author_keys": [
+"/authors/OL8312132A"
+],
+"author_names": [
+"Lulu Miller"
+],
+"first_publish_year": 2020,
+"lending_edition_s": null,
+"edition_key": [
+"OL40234131M",
+"OL29822227M",
+"OL32006141M",
+"OL29564998M",
+"OL28039829M"
+],
+"cover_id": 9423979,
+"cover_edition_key": "OL28039829M"
+},
+"logged_edition": "/books/OL29564998M",
+"logged_date": "2022/03/20, 00:44:48"
+},
+{
+"work": {
+"title": "The Tyranny of Merit",
+"key": "/works/OL20836893W",
+"author_keys": [
+"/authors/OL217207A"
+],
+"author_names": [
+"Michael J. Sandel"
+],
+"first_publish_year": 2020,
+"lending_edition_s": null,
+"edition_key": [
+"OL32041253M",
+"OL29489478M",
+"OL29870798M",
+"OL31839177M",
+"OL28235094M",
+"OL28209626M"
+],
+"cover_id": 10144084,
+"cover_edition_key": "OL28209626M"
+},
+"logged_edition": null,
+"logged_date": "2022/03/16, 13:26:14"
+},
+{
+"work": {
+"title": "On Aristotle",
+"key": "/works/OL19972018W",
+"author_keys": [
+"/authors/OL5214347A"
+],
+"author_names": [
+"Alan Ryan"
+],
+"first_publish_year": 2013,
+"lending_edition_s": null,
+"edition_key": [
+"OL46593844M",
+"OL28556726M",
+"OL27152208M"
+],
+"cover_id": 11689572,
+"cover_edition_key": "OL27152208M"
+},
+"logged_edition": null,
+"logged_date": "2022/03/16, 13:23:29"
+},
+{
+"work": {
+"title": "Dick Gregory's political primer",
+"key": "/works/OL3875876W",
+"author_keys": [
+"/authors/OL697828A"
+],
+"author_names": [
+"Dick Gregory"
+],
+"first_publish_year": 1972,
+"lending_edition_s": null,
+"edition_key": [
+"OL29868750M",
+"OL29853509M",
+"OL32461062M",
+"OL5340062M",
+"OL31943652M",
+"OL5759786M"
+],
+"cover_id": 8077684,
+"cover_edition_key": "OL5759786M"
+},
+"logged_edition": "/books/OL5759786M",
+"logged_date": "2022/03/16, 13:22:16"
+},
+{
+"work": {
+"title": "Range",
+"key": "/works/OL20803380W",
+"author_keys": [
+"/authors/OL2493526A"
+],
+"author_names": [
+"David Epstein"
+],
+"first_publish_year": 2019,
+"lending_edition_s": null,
+"edition_key": [
+"OL29482836M",
+"OL31976623M",
+"OL28161804M",
+"OL31993404M",
+"OL29518863M"
+],
+"cover_id": 10101241,
+"cover_edition_key": "OL28161804M"
+},
+"logged_edition": "/books/OL31993404M",
+"logged_date": "2022/03/14, 21:30:38"
+},
+{
+"work": {
+"title": "How to Change Your Mind",
+"key": "/works/OL20159801W",
+"author_keys": [
+"/authors/OL539266A"
+],
+"author_names": [
+"Michael Pollan"
+],
+"first_publish_year": 2018,
+"lending_edition_s": null,
+"edition_key": [
+"OL26609842M",
+"OL26959057M",
+"OL26964341M",
+"OL27929219M",
+"OL27341103M",
+"OL26507104M",
+"OL27929218M",
+"OL34402303M",
+"OL30125176M",
+"OL28707938M",
+"OL37679813M",
+"OL38789949M"
+],
+"cover_id": 8805168,
+"cover_edition_key": "OL27341103M"
+},
+"logged_edition": "/books/OL26959057M",
+"logged_date": "2022/02/14, 03:42:33"
+},
+{
+"work": {
+"title": "Ghost Work",
+"key": "/works/OL20827527W",
+"author_keys": [
+"/authors/OL238913A",
+"/authors/OL7954363A"
+],
+"author_names": [
+"Mary L. Gray",
+"Siddharth Suri"
+],
+"first_publish_year": 2019,
+"lending_edition_s": null,
+"edition_key": [
+"OL29797334M",
+"OL28899591M",
+"OL28196072M",
+"OL28196071M"
+],
+"cover_id": 10131831,
+"cover_edition_key": "OL28196071M"
+},
+"logged_edition": "/books/OL28196071M",
+"logged_date": "2022/02/05, 21:55:22"
+},
+{
+"work": {
+"title": "Digital_Humanities",
+"key": "/works/OL21583006W",
+"author_keys": [
+"/authors/OL3260547A",
+"/authors/OL5960187A",
+"/authors/OL1394940A",
+"/authors/OL3397010A",
+"/authors/OL2815566A"
+],
+"author_names": [
+"Anne Burdick",
+"Johanna Drucker",
+"Peter Lunenfeld",
+"Todd Presner",
+"Jeffrey Schnapp"
+],
+"first_publish_year": 2012,
+"lending_edition_s": null,
+"edition_key": [
+"OL29736288M",
+"OL38829980M",
+"OL53243410M",
+"OL53314708M",
+"OL37815029M"
+],
+"cover_id": 12597935,
+"cover_edition_key": "OL29736288M"
+},
+"logged_edition": "/books/OL29736288M",
+"logged_date": "2022/01/31, 07:00:07"
+},
+{
+"work": {
+"title": "Why We Sleep",
+"key": "/works/OL20168133W",
+"author_keys": [
+"/authors/OL7147517A"
+],
+"author_names": [
+"Matthew P. Walker"
+],
+"first_publish_year": 2017,
+"lending_edition_s": null,
+"edition_key": [
+"OL27914232M",
+"OL27834533M",
+"OL28416821M",
+"OL27350689M",
+"OL39822197M",
+"OL26935529M",
+"OL28371841M"
+],
+"cover_id": 8814155,
+"cover_edition_key": "OL27350689M"
+},
+"logged_edition": "/books/OL28416821M",
+"logged_date": "2022/01/26, 06:31:27"
+},
+{
+"work": {
+"title": "World brain",
+"key": "/works/OL52183W",
+"author_keys": [
+"/authors/OL13066A",
+"/authors/OL226057A",
+"/authors/OL8214605A"
+],
+"author_names": [
+"H. G. Wells",
+"Bruce Sterling",
+"Joseph Reagle"
+],
+"first_publish_year": 1938,
+"lending_edition_s": "OL6375915M",
+"edition_key": [
+"OL34128169M",
+"OL26251747M",
+"OL9319869M",
+"OL8204600M",
+"OL13749321M",
+"OL9461535M",
+"OL4767516M",
+"OL16412384M",
+"OL6367855M",
+"OL6375915M"
+],
+"cover_id": 8117032,
+"cover_edition_key": "OL6375915M"
+},
+"logged_edition": "/books/OL4767516M",
+"logged_date": "2022/01/14, 21:09:47"
+},
+{
+"work": {
+"title": "Good faith collaboration",
+"key": "/works/OL15895374W",
+"author_keys": [
+"/authors/OL6775015A"
+],
+"author_names": [
+"Joseph Michael Reagle"
+],
+"first_publish_year": 2010,
+"lending_edition_s": null,
+"edition_key": [
+"OL24002674M"
+],
+"cover_id": 7105515,
+"cover_edition_key": null
+},
+"logged_edition": "/books/OL24002674M",
+"logged_date": "2022/01/14, 21:08:04"
+},
+{
+"work": {
+"title": "The matrix",
+"key": "/works/OL3460495W",
+"author_keys": [
+"/authors/OL576452A"
+],
+"author_names": [
+"John S. Quarterman"
+],
+"first_publish_year": 1989,
+"lending_edition_s": "OL2183604M",
+"edition_key": [
+"OL8574195M",
+"OL2183604M"
+],
+"cover_id": 4819121,
+"cover_edition_key": "OL8574195M"
+},
+"logged_edition": "/books/OL8574195M",
+"logged_date": "2022/01/14, 20:53:13"
+},
+{
+"work": {
+"title": "Too much to know",
+"key": "/works/OL15455353W",
+"author_keys": [
+"/authors/OL541191A"
+],
+"author_names": [
+"Ann Blair"
+],
+"first_publish_year": 2010,
+"lending_edition_s": null,
+"edition_key": [
+"OL24422423M"
+],
+"cover_id": 6975989,
+"cover_edition_key": "OL24422423M"
+},
+"logged_edition": "/books/OL24422423M",
+"logged_date": "2022/01/04, 04:23:38"
+},
+{
+"work": {
+"title": "The Coddling of the American Mind",
+"key": "/works/OL19664112W",
+"author_keys": [
+"/authors/OL3026533A",
+"/authors/OL1428806A"
+],
+"author_names": [
+"Greg Lukianoff",
+"Jonathan Haidt"
+],
+"first_publish_year": 2018,
+"lending_edition_s": null,
+"edition_key": [
+"OL28202924M",
+"OL27361398M",
+"OL26883316M",
+"OL28717501M",
+"OL38789837M",
+"OL28690574M"
+],
+"cover_id": 10138103,
+"cover_edition_key": "OL28202924M"
+},
+"logged_edition": "/books/OL26883316M",
+"logged_date": "2021/12/31, 20:54:39"
+},
+{
+"work": {
+"title": "Bowling Alone",
+"key": "/works/OL4291077W",
+"author_keys": [
+"/authors/OL832898A"
+],
+"author_names": [
+"Robert D. Putnam"
+],
+"first_publish_year": 2000,
+"lending_edition_s": null,
+"edition_key": [
+"OL51298765M",
+"OL33984076M",
+"OL7926623M",
+"OL7721526M",
+"OL28934294M",
+"OL23244471M"
+],
+"cover_id": 426348,
+"cover_edition_key": "OL7721526M"
+},
+"logged_edition": "/books/OL23244471M",
+"logged_date": "2021/12/31, 20:50:33"
+},
+{
+"work": {
+"title": "In Defense of Food",
+"key": "/works/OL3296482W",
+"author_keys": [
+"/authors/OL539266A"
+],
+"author_names": [
+"Michael Pollan"
+],
+"first_publish_year": 2008,
+"lending_edition_s": "OL37788376M",
+"edition_key": [
+"OL47686095M",
+"OL43695985M",
+"OL37788376M",
+"OL24304385M",
+"OL28453855M",
+"OL28443121M",
+"OL24225704M",
+"OL18008081M",
+"OL10099981M",
+"OL12433642M",
+"OL24300380M",
+"OL16364673M",
+"OL24266078M",
+"OL24300382M",
+"OL23142049M"
+],
+"cover_id": 2960867,
+"cover_edition_key": "OL12433642M"
+},
+"logged_edition": "/books/OL16364673M",
+"logged_date": "2021/12/21, 23:09:07"
+},
+{
+"work": {
+"title": "The Wizard and the Prophet",
+"key": "/works/OL17923653W",
+"author_keys": [
+"/authors/OL583603A"
+],
+"author_names": [
+"Charles C. Mann"
+],
+"first_publish_year": 2018,
+"lending_edition_s": null,
+"edition_key": [
+"OL30599750M",
+"OL28981634M",
+"OL28233021M",
+"OL27942968M",
+"OL27362162M",
+"OL26496950M"
+],
+"cover_id": 8250114,
+"cover_edition_key": "OL26496950M"
+},
+"logged_edition": "/books/OL28233021M",
+"logged_date": "2021/12/14, 05:45:58"
+},
+{
+"work": {
+"title": "Decolonizing wealth",
+"key": "/works/OL19762051W",
+"author_keys": [
+"/authors/OL7543799A",
+"/authors/OL9745265A"
+],
+"author_names": [
+"Edgar Villanueva",
+"Bishop William J. Barber, II, I. I."
+],
+"first_publish_year": 2018,
+"lending_edition_s": null,
+"edition_key": [
+"OL38043637M",
+"OL34972278M",
+"OL38207518M",
+"OL26975057M",
+"OL34700660M",
+"OL28150396M",
+"OL38038748M",
+"OL34972279M"
+],
+"cover_id": 14829460,
+"cover_edition_key": "OL26975057M"
+},
+"logged_edition": "/books/OL26975057M",
+"logged_date": "2021/12/14, 05:42:47"
+},
+{
+"work": {
+"title": "Lessons from the Titans",
+"key": "/works/OL21177673W",
+"author_keys": [
+"/authors/OL2726915A",
+"/authors/OL8109888A",
+"/authors/OL8109889A"
+],
+"author_names": [
+"Scott Davis",
+"Carter Copeland",
+"Rob Wertheimer"
+],
+"first_publish_year": 2020,
+"lending_edition_s": null,
+"edition_key": [
+"OL28680029M"
+],
+"cover_id": 10332972,
+"cover_edition_key": "OL28680029M"
+},
+"logged_edition": "/books/OL28680029M",
+"logged_date": "2021/12/11, 06:24:40"
+},
+{
+"work": {
+"title": "Thinking, fast and slow",
+"key": "/works/OL15992072W",
+"author_keys": [
+"/authors/OL2066695A",
+"/authors/OL13673268A"
+],
+"author_names": [
+"Daniel Kahneman",
+"Daniel Kahneman"
+],
+"first_publish_year": 2011,
+"lending_edition_s": "OL39216579M",
+"edition_key": [
+"OL56034889M",
+"OL27740089M",
+"OL39216579M",
+"OL27962257M",
+"OL45318702M",
+"OL47152347M",
+"OL46899948M",
+"OL32724738M",
+"OL26405310M",
+"OL37061785M",
+"OL32066930M",
+"OL38025478M",
+"OL38090969M",
+"OL38715031M",
+"OL26452282M",
+"OL26452281M",
+"OL35605099M",
+"OL37795641M",
+"OL28170486M",
+"OL28170487M",
+"OL25663290M",
+"OL25439870M",
+"OL36689110M",
+"OL32745509M",
+"OL31949087M",
+"OL28227306M",
+"OL28418340M",
+"OL27153953M",
+"OL27086468M",
+"OL27922570M",
+"OL27665373M",
+"OL26208390M",
+"OL24896701M",
+"OL25416865M",
+"OL25426844M"
+],
+"cover_id": 13290711,
+"cover_edition_key": "OL38090969M"
+},
+"logged_edition": "/books/OL28227306M",
+"logged_date": "2021/12/11, 04:41:06"
+},
+{
+"work": {
+"title": "Spiel",
+"key": "/works/OL2444627W",
+"author_keys": [
+"/authors/OL338575A"
+],
+"author_names": [
+"Manfred Eigen"
+],
+"first_publish_year": 1980,
+"lending_edition_s": "OL21358470M",
+"edition_key": [
+"OL1713880M",
+"OL21358470M",
+"OL20093083M",
+"OL4402204M",
+"OL3506384M"
+],
+"cover_id": 440671,
+"cover_edition_key": "OL1713880M"
+},
+"logged_edition": "/books/OL3506384M",
+"logged_date": "2021/12/08, 20:04:27"
+},
+{
+"work": {
+"title": "The Cold Start Problem",
+"key": "/works/OL24182444W",
+"author_keys": [
+"/authors/OL7318750A"
+],
+"author_names": [
+"Andrew Chen"
+],
+"first_publish_year": 2021,
+"lending_edition_s": null,
+"edition_key": [
+"OL34688593M",
+"OL38017229M",
+"OL34781101M",
+"OL33829465M",
+"OL31924598M",
+"OL35982439M"
+],
+"cover_id": 10607120,
+"cover_edition_key": "OL31924598M"
+},
+"logged_edition": "/books/OL34688593M",
+"logged_date": "2021/12/07, 19:30:16"
+},
+{
+"work": {
+"title": "The Body Keeps the Score",
+"key": "/works/OL18147687W",
+"author_keys": [
+"/authors/OL2873756A"
+],
+"author_names": [
+"Bessel van der Kolk"
+],
+"first_publish_year": 2014,
+"lending_edition_s": null,
+"edition_key": [
+"OL47221950M",
+"OL47018127M",
+"OL59595975M",
+"OL57480627M",
+"OL27869218M",
+"OL35426395M",
+"OL52238306M",
+"OL38797305M",
+"OL36631094M",
+"OL35664922M",
+"OL32924427M",
+"OL32702093M",
+"OL32179988M",
+"OL28577932M",
+"OL32939089M",
+"OL34085491M",
+"OL27559101M",
+"OL27158788M",
+"OL26631800M"
+],
+"cover_id": 8315367,
+"cover_edition_key": "OL26631800M"
+},
+"logged_edition": "/books/OL26631800M",
+"logged_date": "2021/12/07, 14:44:21"
+},
+{
+"work": {
+"title": "Sex at Dawn",
+"key": "/works/OL15568568W",
+"author_keys": [
+"/authors/OL6762923A",
+"/authors/OL7169838A"
+],
+"author_names": [
+"Christopher Ryan",
+"Cacilda Jethá"
+],
+"first_publish_year": 2010,
+"lending_edition_s": null,
+"edition_key": [
+"OL27915066M",
+"OL35319921M",
+"OL36708685M",
+"OL37368026M",
+"OL31963052M",
+"OL25327730M",
+"OL23936316M",
+"OL24521078M"
+],
+"cover_id": 6685266,
+"cover_edition_key": "OL24521078M"
+},
+"logged_edition": "/books/OL24521078M",
+"logged_date": "2021/12/07, 02:15:38"
+}
+]
+}
